@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حنّة فاطمة وأسامة</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
+*{box-sizing:border-box} body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#3c2431,#160f19 65%);color:#f8e9d5;font-family:'Cairo',sans-serif;display:grid;place-items:center;padding:22px}
+.card{width:min(100%,520px);min-height:690px;border:1px solid #c6a36c;border-radius:28px;padding:26px 22px;text-align:center;position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.015));box-shadow:0 25px 80px #0008}
+.card:before,.card:after{content:"✦";position:absolute;color:#d8b77d;font-size:42px;opacity:.7}.card:before{top:15px;right:20px}.card:after{bottom:15px;left:20px}
+.small{color:#d9bd8d;letter-spacing:2px;font-size:13px;margin-top:18px}
+h1{font-family:'Amiri',serif;font-size:48px;line-height:1.2;margin:20px 0 8px;color:#f5d9a6}
+.names{font-family:'Amiri',serif;font-size:37px;margin:10px 0;color:#fff1db}
+.subtitle{font-size:17px;color:#e8d7c4}
+.seal{margin:35px auto 18px;width:112px;height:112px;border-radius:50%;border:2px solid #d6b477;background:linear-gradient(145deg,#9e2948,#5b142e);display:grid;place-items:center;font-size:42px;box-shadow:0 0 0 8px #d6b47718;cursor:pointer;transition:.3s}
+.seal:active{transform:scale(.94)}
+.hint{font-size:13px;color:#d7c09f;margin-bottom:24px}
+.details{display:none;animation:fade .8s ease both}.details.show{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.line{height:1px;background:linear-gradient(90deg,transparent,#c6a36c,transparent);margin:22px 0}
+.info{font-size:17px;line-height:2.1}.date{font-family:'Amiri',serif;font-size:32px;color:#f5d9a6}
+.note{font-size:12px;color:#cbb99f;margin-top:18px}
+button{border:1px solid #d6b477;background:#d6b477;color:#271722;padding:12px 22px;border-radius:30px;font-family:inherit;font-weight:700;font-size:15px;margin-top:15px;cursor:pointer}
+a{color:#f4d8a5;text-decoration:none}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="small">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيم</div>
+  <div class="small">دعوة ليلة الحنّة</div>
+  <h1>ليلة من العمر</h1>
+  <div class="names">فاطمة &amp; أسامة</div>
+  <div class="subtitle">بفرح ومحبة، ندعوكم لمشاركتنا أجمل اللحظات</div>
+  <div class="seal" id="seal" role="button" aria-label="افتح الدعوة" onclick="openInvite()">💍</div>
+  <div class="hint" id="hint">اضغط على الخاتم لفتح الدعوة</div>
+  <section class="details" id="details">
+    <div class="line"></div>
+    <div class="info">نتشرّف بحضوركم ومشاركتكم فرحتنا في ليلة الحنّة</div>
+    <div class="date">الخميس 15 أبريل 2027</div>
+    <div class="info">الساعة 7:00 مساءً</div>
+    <div class="line"></div>
+    <div class="info">📍 المكان: يُحدّد لاحقًا</div>
+    <div class="note">ملاحظة: تفاصيل القاعة مؤقتة وسيتم تحديثها عند تأكيد المكان.</div>
+    <button onclick="shareInvite()">مشاركة الدعوة</button>
+  </section>
+  <div class="small" style="margin-top:28px">وجودكم يزيد فرحتنا</div>
+</main>
+<script>
+function openInvite(){document.getElementById('details').classList.add('show');document.getElementById('hint').textContent='أهلًا وسهلًا فيكم ❤️';document.getElementById('seal').textContent='♥';}
+function shareInvite(){if(navigator.share){navigator.share({title:'حنّة فاطمة وأسامة',text:'دعوتكم لليلة حنّة فاطمة وأسامة'}).catch(()=>{});}else{alert('بعد نشر الدعوة، انسخ رابط الصفحة وشاركه مع أحبابك.');}}
+</script>
+</body>
+</html>
