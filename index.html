@@ -1,54 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>حنّة فاطمة وأسامة</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17251e">
+<title>ليلة الحنّة | فاطمة وأسامة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
-*{box-sizing:border-box} body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#3c2431,#160f19 65%);color:#f8e9d5;font-family:'Cairo',sans-serif;display:grid;place-items:center;padding:22px}
-.card{width:min(100%,520px);min-height:690px;border:1px solid #c6a36c;border-radius:28px;padding:26px 22px;text-align:center;position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.015));box-shadow:0 25px 80px #0008}
-.card:before,.card:after{content:"✦";position:absolute;color:#d8b77d;font-size:42px;opacity:.7}.card:before{top:15px;right:20px}.card:after{bottom:15px;left:20px}
-.small{color:#d9bd8d;letter-spacing:2px;font-size:13px;margin-top:18px}
-h1{font-family:'Amiri',serif;font-size:48px;line-height:1.2;margin:20px 0 8px;color:#f5d9a6}
-.names{font-family:'Amiri',serif;font-size:37px;margin:10px 0;color:#fff1db}
-.subtitle{font-size:17px;color:#e8d7c4}
-.seal{margin:35px auto 18px;width:112px;height:112px;border-radius:50%;border:2px solid #d6b477;background:linear-gradient(145deg,#9e2948,#5b142e);display:grid;place-items:center;font-size:42px;box-shadow:0 0 0 8px #d6b47718;cursor:pointer;transition:.3s}
-.seal:active{transform:scale(.94)}
-.hint{font-size:13px;color:#d7c09f;margin-bottom:24px}
-.details{display:none;animation:fade .8s ease both}.details.show{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
-.line{height:1px;background:linear-gradient(90deg,transparent,#c6a36c,transparent);margin:22px 0}
-.info{font-size:17px;line-height:2.1}.date{font-family:'Amiri',serif;font-size:32px;color:#f5d9a6}
-.note{font-size:12px;color:#cbb99f;margin-top:18px}
-button{border:1px solid #d6b477;background:#d6b477;color:#271722;padding:12px 22px;border-radius:30px;font-family:inherit;font-weight:700;font-size:15px;margin-top:15px;cursor:pointer}
-a{color:#f4d8a5;text-decoration:none}
+:root{--green:#17251e;--green2:#24382b;--gold:#d8b875;--cream:#f8f0df;--red:#8f3440;--ink:#243027}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#40513d 0,#1b2a21 46%,#111a15 100%);color:var(--cream);font-family:Cairo, sans-serif;min-height:100vh;padding:22px 12px 50px;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.14;background-image:repeating-linear-gradient(45deg,transparent 0 12px,#d8b875 12px 13px,transparent 13px 25px),repeating-linear-gradient(-45deg,transparent 0 12px,#d8b875 12px 13px,transparent 13px 25px);mask-image:linear-gradient(to bottom,black,transparent 55%);z-index:0}
+.page{position:relative;z-index:1;max-width:560px;margin:auto;border:1px solid #d8b87599;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,#f6edda 0%,#eee0c4 100%);color:var(--ink);box-shadow:0 28px 90px #0008}
+.top-pattern{height:20px;background:repeating-linear-gradient(90deg,#8f3440 0 9px,#d8b875 9px 18px,#24382b 18px 27px,#f8f0df 27px 36px)}
+.hero{padding:28px 22px 22px;text-align:center;position:relative}
+.bism{font-family:Amiri,serif;font-size:19px;color:#58664e}
+.kicker{font-size:12px;letter-spacing:3px;color:#8f3440;font-weight:800;margin-top:12px}
+h1{font:700 clamp(39px,10vw,56px)/1.1 Amiri,serif;color:#314532;margin:12px 0 4px}
+.names{font:700 clamp(32px,8vw,43px) Amiri,serif;color:#8f3440;margin:8px 0}
+.subtitle{font-size:14px;line-height:2;color:#5c6253;max-width:390px;margin:auto}
+.ornament{display:flex;align-items:center;gap:12px;justify-content:center;color:#a27b3e;margin:17px auto}
+.ornament:before,.ornament:after{content:"";height:1px;width:72px;background:linear-gradient(90deg,transparent,#a27b3e)}
+.ornament:after{transform:rotate(180deg)}
+.seal-wrap{margin:18px auto 8px}
+.seal{border:0;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c65c61,#842d3b 70%);color:#f9e8c2;font-size:38px;box-shadow:0 0 0 5px #d8b875,0 0 0 9px #d8b87544,0 12px 22px #56302355;cursor:pointer;transition:transform .35s,filter .35s}
+.seal:active{transform:scale(.9) rotate(-8deg)}
+.hint{font-size:12px;color:#8b7651;margin-top:12px}
+.invite{display:none;padding:0 20px 28px;animation:rise .9s ease both}
+.invite.open{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.photo-frame{padding:9px;border:1px solid #b58c4d;border-radius:190px 190px 22px 22px;background:#fff9ec;box-shadow:0 10px 25px #57462a22;max-width:390px;margin:0 auto 20px}
+.photo-frame img{width:100%;height:430px;object-fit:cover;object-position:center 30%;display:block;border-radius:180px 180px 15px 15px}
+.caption{text-align:center;font:700 23px Amiri,serif;color:#314532;margin:8px 0}
+.section{border-top:1px solid #c9b58d;padding:20px 0;text-align:center}
+.section-title{font:700 26px Amiri,serif;color:#8f3440;margin:0 0 8px}
+.info{font-size:15px;line-height:2.1;color:#414c3f}
+.date{font:700 31px Amiri,serif;color:#314532}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;direction:ltr;margin:14px 0}
+.unit{background:#314532;color:#f7edda;border:1px solid #c9a65d;border-radius:13px;padding:10px 3px}
+.unit b{display:block;font-size:23px;line-height:1.3}
+.unit span{font-size:10px;color:#e7d3a9}
+.kufiya{height:15px;margin:4px 0 15px;background:linear-gradient(135deg,transparent 25%,#8f3440 25% 35%,transparent 35% 65%,#8f3440 65% 75%,transparent 75%),linear-gradient(45deg,transparent 25%,#8f3440 25% 35%,transparent 35% 65%,#8f3440 65% 75%,transparent 75%);background-size:22px 15px;opacity:.7}
+.formbox{background:#fff9ec;border:1px solid #c8ae7a;border-radius:18px;padding:16px;text-align:right}
+label{display:block;font-size:13px;font-weight:700;color:#45513f;margin:10px 0 5px}
+input,select{width:100%;padding:13px 12px;border:1px solid #c8b58d;border-radius:11px;background:white;color:#26352a;font:inherit;font-size:14px}
+.btn{display:inline-block;border:0;border-radius:25px;background:#8f3440;color:#fff5e4;padding:12px 21px;font:700 14px Cairo;cursor:pointer;margin-top:13px}
+.btn.gold{background:#b28a4c;color:#1d2b21}
+.result{display:none;margin-top:12px;padding:11px;border-radius:10px;background:#e5efdf;color:#314532;font-size:13px}
+.list{margin:12px 0 0;padding:0;list-style:none}
+.list li{padding:9px 5px;border-bottom:1px dashed #cdbb96;font-size:13px;color:#414c3f;display:flex;justify-content:space-between;gap:10px}
+.smallnote{font-size:11px;line-height:1.8;color:#857657;margin-top:12px}
+.footer{text-align:center;padding:22px;background:#314532;color:#f6e9cf;font:20px Amiri,serif}
+.actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d2a957;outline-offset:2px}
+@media(max-width:390px){.photo-frame img{height:360px}.hero{padding-inline:16px}.invite{padding-inline:15px}}
 </style>
 </head>
 <body>
-<main class="card">
-  <div class="small">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيم</div>
-  <div class="small">دعوة ليلة الحنّة</div>
-  <h1>ليلة من العمر</h1>
-  <div class="names">فاطمة &amp; أسامة</div>
-  <div class="subtitle">بفرح ومحبة، ندعوكم لمشاركتنا أجمل اللحظات</div>
-  <div class="seal" id="seal" role="button" aria-label="افتح الدعوة" onclick="openInvite()">💍</div>
-  <div class="hint" id="hint">اضغط على الخاتم لفتح الدعوة</div>
-  <section class="details" id="details">
-    <div class="line"></div>
-    <div class="info">نتشرّف بحضوركم ومشاركتكم فرحتنا في ليلة الحنّة</div>
-    <div class="date">الخميس 15 أبريل 2027</div>
-    <div class="info">الساعة 7:00 مساءً</div>
-    <div class="line"></div>
-    <div class="info">📍 المكان: يُحدّد لاحقًا</div>
-    <div class="note">ملاحظة: تفاصيل القاعة مؤقتة وسيتم تحديثها عند تأكيد المكان.</div>
-    <button onclick="shareInvite()">مشاركة الدعوة</button>
+<main class="page">
+  <div class="top-pattern"></div>
+  <header class="hero">
+    <div class="bism">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيم</div>
+    <div class="kicker">دعوة من القلب • ليلة الحنّة</div>
+    <h1>يا مرحبا بالفرح</h1>
+    <div class="names">فاطمة <span style="color:#b28a4c">&amp;</span> أسامة</div>
+    <p class="subtitle">على أرض المحبة، وبفرحة أهلنا وأحبابنا، ندعوكم لمشاركتنا ليلة من ليالي العمر</p>
+    <div class="ornament">✦ ❈ ✦</div>
+    <div class="seal-wrap"><button class="seal" id="seal" aria-label="افتح الدعوة" onclick="openInvite()">✦</button></div>
+    <div class="hint" id="hint">اضغطوا على الختم لفتح الدعوة</div>
+  </header>
+
+  <section class="invite" id="invite">
+    <div class="photo-frame"><img src="couple.jpg" alt="صورة فاطمة وأسامة"></div>
+    <div class="caption">فرحتنا بتحلى بوجودكم</div>
+    <div class="kufiya"></div>
+    <section class="section">
+      <h2 class="section-title">ليلة الحنّة</h2>
+      <div class="info">نتشرّف بحضوركم ومشاركتنا فرحتنا</div>
+      <div class="date">15 أبريل 2027</div>
+      <div class="info">يوم الخميس • الساعة 7:00 مساءً</div>
+      <div class="info" style="margin-top:8px">📍 المكان: يُحدّد لاحقًا</div>
+      <div class="smallnote">تفاصيل القاعة مؤقتة وسيتم تحديثها عند اعتماد المكان.</div>
+      <div class="countdown" aria-label="العد التنازلي">
+        <div class="unit"><b id="days">—</b><span>يوم</span></div>
+        <div class="unit"><b id="hours">—</b><span>ساعة</span></div>
+        <div class="unit"><b id="minutes">—</b><span>دقيقة</span></div>
+        <div class="unit"><b id="seconds">—</b><span>ثانية</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">سجّلوا أسماءكم</h2>
+      <p class="info">اكتب اسمك وعدد الأشخاص المرافقين إلك، عشان نرتّب استقبالكم بكل محبة.</p>
+      <div class="formbox">
+        <form id="guestForm">
+          <label for="guestName">الاسم</label>
+          <input id="guestName" name="guestName" placeholder="اكتب اسمك" maxlength="60" required>
+          <label for="guestCount">عدد الأشخاص معك (بما فيهم أنت)</label>
+          <select id="guestCount" name="guestCount">
+            <option value="1">1 شخص</option><option value="2">2 أشخاص</option><option value="3">3 أشخاص</option><option value="4">4 أشخاص</option><option value="5">5 أشخاص</option><option value="6">6 أشخاص</option><option value="7">7 أشخاص</option><option value="8">8 أشخاص</option><option value="9">9 أشخاص</option><option value="10">10 أشخاص</option>
+          </select>
+          <button class="btn" type="submit">حفظ التسجيل التجريبي</button>
+        </form>
+        <div class="result" id="savedMsg" role="status"></div>
+      </div>
+      <div class="smallnote">نسخة تجريبية: الأسماء محفوظة على هذا الجهاز والمتصفح فقط، ولا تصل لفاطمة وأسامة أو لأي شخص آخر.</div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">قائمة التسجيلات التجريبية</h2>
+      <div class="info">عدد الأسماء: <b id="guestTotal">0</b> • مجموع الأشخاص: <b id="peopleTotal">0</b></div>
+      <ul class="list" id="guestList"><li>لسّه ما في تسجيلات تجريبية</li></ul>
+      <div class="actions">
+        <button class="btn gold" type="button" onclick="shareInvite()">مشاركة الدعوة</button>
+        <button class="btn gold" type="button" onclick="clearDemo()">مسح التسجيلات التجريبية</button>
+      </div>
+    </section>
+    <div class="footer">أهلاً وسهلاً فيكم… نورتوا فرحتنا ❤️</div>
   </section>
-  <div class="small" style="margin-top:28px">وجودكم يزيد فرحتنا</div>
+  <div class="top-pattern"></div>
 </main>
 <script>
-function openInvite(){document.getElementById('details').classList.add('show');document.getElementById('hint').textContent='أهلًا وسهلًا فيكم ❤️';document.getElementById('seal').textContent='♥';}
-function shareInvite(){if(navigator.share){navigator.share({title:'حنّة فاطمة وأسامة',text:'دعوتكم لليلة حنّة فاطمة وأسامة'}).catch(()=>{});}else{alert('بعد نشر الدعوة، انسخ رابط الصفحة وشاركه مع أحبابك.');}}
+const KEY='fatima-osama-demo-guests-v1';
+function openInvite(){
+  document.getElementById('invite').classList.add('open');
+  document.getElementById('hint').textContent='يا مية أهلا وسهلا فيكم ❤️';
+  document.getElementById('seal').textContent='♥';
+  document.getElementById('invite').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function getGuests(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
+function renderGuests(){
+  const guests=getGuests(), list=document.getElementById('guestList');
+  const people=guests.reduce((sum,g)=>sum+g.count,0);
+  document.getElementById('guestTotal').textContent=guests.length;
+  document.getElementById('peopleTotal').textContent=people;
+  list.innerHTML='';
+  if(!guests.length){list.innerHTML='<li>لسّه ما في تسجيلات تجريبية</li>';return}
+  guests.forEach(g=>{const li=document.createElement('li');const n=document.createElement('span');const c=document.createElement('b');n.textContent=g.name;c.textContent=g.count+' أشخاص';li.append(n,c);list.append(li)});
+}
+document.getElementById('guestForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('guestName').value.trim();
+  const count=Number(document.getElementById('guestCount').value);
+  if(!name)return;
+  const guests=getGuests();guests.push({name,count});
+  localStorage.setItem(KEY,JSON.stringify(guests));
+  document.getElementById('savedMsg').style.display='block';
+  document.getElementById('savedMsg').textContent='تم حفظ التسجيل التجريبي على هذا الجهاز فقط. شكرًا إلك!';
+  e.target.reset();renderGuests();
+});
+function clearDemo(){if(confirm('متأكد بدك تمسح كل التسجيلات التجريبية من هذا الجهاز؟')){localStorage.removeItem(KEY);renderGuests();document.getElementById('savedMsg').style.display='none'}}
+function shareInvite(){if(navigator.share){navigator.share({title:'ليلة حنّة فاطمة وأسامة',text:'دعوتكم لليلة حنّة فاطمة وأسامة'}).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>alert('تم نسخ الرابط'))}else{alert('انسخ رابط الدعوة من شريط العنوان وشاركه مع أحبابك')}}
+function tick(){
+  const target=new Date('2027-04-15T19:00:00');
+  let diff=Math.max(0,target-new Date());
+  const d=Math.floor(diff/86400000);diff%=86400000;
+  const h=Math.floor(diff/3600000);diff%=3600000;
+  const m=Math.floor(diff/60000);const s=Math.floor((diff%60000)/1000);
+  document.getElementById('days').textContent=d;
+  document.getElementById('hours').textContent=h;
+  document.getElementById('minutes').textContent=m;
+  document.getElementById('seconds').textContent=s;
+}
+renderGuests();tick();setInterval(tick,1000);
 </script>
 </body>
 </html>
